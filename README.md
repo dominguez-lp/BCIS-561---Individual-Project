@@ -1,5 +1,5 @@
 FILE: Executive Summary Memo: Netflix Content Insight & Acquisition Strategy
-LAST UPDATED: 5/7/2026F
+LAST UPDATED: 5/7/2025
 
 Overview: 
 This project is part of a structured course assignment for BCIS 561 Business Analytisc I at New Mexico State University. This analysis explores Netflix’s content library to uncover growth trends, popular categories, regional content production, and gaps in the current offerings. The insights aim to guide strategic decision-making in content acquisition to help Netflix strengthen its global presence and appeal to a wider, more diverse audience
